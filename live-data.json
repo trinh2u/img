@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-23T12:46:58+07:00",
+  "generatedAt": "2026-11-24T12:52:06+07:00",
   "source": {
     "status": "ok",
     "mode": "real_connector_data",
@@ -32,7 +32,7 @@
           "provider": "Local Playwright TikTok Studio / Creator LIVE",
           "status": "ok",
           "sessions": 22,
-          "lastChecked": "2026-11-23T12:44:31+07:00",
+          "lastChecked": "2026-11-24T12:44:35+07:00",
           "dateRange": {
             "from": "2026-09-01",
             "to": "2026-09-12"
@@ -47,8 +47,8 @@
           "handle": "@ktv.oscarnhatphuong",
           "provider": "Local Playwright TikTok Studio / Creator LIVE",
           "status": "ok",
-          "sessions": 15,
-          "lastChecked": "2026-11-23T12:46:58+07:00",
+          "sessions": 16,
+          "lastChecked": "2026-11-24T12:52:06+07:00",
           "dateRange": {
             "from": "2026-09-13",
             "to": "2026-09-13"
@@ -60,17 +60,17 @@
           "note": "Collected locally from the authenticated TikTok Creator/TikTok Studio LIVE analytics session."
         }
       ],
-      "sessions": 37,
-      "lastChecked": "2026-11-23T12:46:58+07:00",
+      "sessions": 38,
+      "lastChecked": "2026-11-24T12:52:06+07:00",
       "note": "Multi-account TikTok Creator LIVE. Each account uses its own authenticated collector/profile."
     }
   },
   "summary": {
-    "sessions": 37,
-    "views": 80524,
+    "sessions": 38,
+    "views": 90531,
     "peakConcurrentViewers": 1011,
     "watchMinutes": null,
-    "followersGained": 642
+    "followersGained": 722
   },
   "sessions": [
     {
@@ -245,8 +245,9 @@
       "shares": 7,
       "followersGained": 11,
       "source": "Local Playwright TikTok LIVE Center Replay",
-      "diamonds": 33,
-      "detailMetricsSource": "TikTok Creator LIVE analysis authenticated sync"
+      "diamonds": 4,
+      "detailMetricsSource": "TikTok Creator LIVE analysis authenticated sync",
+      "gifters": 3
     },
     {
       "platform": "tiktok",
@@ -270,8 +271,9 @@
       "shares": 3,
       "followersGained": 6,
       "source": "Local Playwright TikTok LIVE Center Replay",
-      "diamonds": 33,
-      "detailMetricsSource": "TikTok Creator LIVE analysis authenticated sync"
+      "diamonds": 4,
+      "detailMetricsSource": "TikTok Creator LIVE analysis authenticated sync",
+      "gifters": 1
     },
     {
       "platform": "tiktok",
@@ -433,6 +435,32 @@
       "dailyMetricsSource": "TikTok LIVE analytics overview",
       "diamonds": 7,
       "gifters": 4,
+      "detailMetricsSource": "TikTok LIVE analysis DOM"
+    },
+    {
+      "platform": "tiktok",
+      "network": "tiktok",
+      "accountHandle": "@ktv.oscarnhatphuong",
+      "liveId": "7694265285533289236",
+      "id": "7694265285533289236",
+      "date": "2026-10-08",
+      "title": "hello",
+      "startTime": "2026-10-08T18:59:35+07:00",
+      "endTime": "2026-10-08T20:37:42+07:00",
+      "durationSec": 5887,
+      "views": 10007,
+      "viewers": 9087,
+      "averageConcurrentViewers": 155,
+      "peakConcurrentViewers": 500,
+      "averageWatchTimeSec": 24,
+      "watchMinutes": null,
+      "likes": 2584,
+      "comments": 540,
+      "shares": 9,
+      "followersGained": 80,
+      "source": "Local Playwright TikTok LIVE Center Replay",
+      "diamonds": 10,
+      "gifters": 6,
       "detailMetricsSource": "TikTok LIVE analysis DOM"
     },
     {
